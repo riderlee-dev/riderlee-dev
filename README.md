@@ -15,7 +15,7 @@
   </p>
 </div>
 
-## Hello, I'm Rider.
+## Hello, I'm Rider! <img src="./assets/rider-lion.png" width="38" alt="Waving lion coder" />
 
 I'm a **Senior Software Engineer** who cares about building software that is useful, dependable, and thoughtfully designed.
 
